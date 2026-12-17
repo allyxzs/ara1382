@@ -1,0 +1,34 @@
+{
+  "records": [
+    {
+      "id": "R001",
+      "person": "Maria Rossi",
+      "event": "nascimento",
+      "date": "1890-03-04",
+      "source": "cartório",
+      "place": "Gênova",
+      "notes": "livro 12, fl. 40",
+      "format": "paper"
+    },
+    {
+      "id": "R002",
+      "person": "João Almeida",
+      "event": "casamento",
+      "date": "1924-06-15",
+      "source": "paróquia",
+      "place": "São Paulo",
+      "notes": "",
+      "format": "scan"
+    },
+    {
+      "id": "R003",
+      "person": "Maria Rossi",
+      "event": "nascimento",
+      "date": "",
+      "source": "",
+      "place": "",
+      "notes": "",
+      "format": "paper"
+    }
+  ]
+}
